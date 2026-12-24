@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">YT Việt Sub</string>
+    <string name="notif_channel_name">Dịch vụ phụ đề trực tiếp</string>
+    <string name="notif_title">YT Việt Sub đang chạy</string>
+    <string name="notif_text">Đang lắng nghe âm thanh để tạo phụ đề tiếng Việt…</string>
+</resources>
